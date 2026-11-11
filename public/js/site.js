@@ -175,6 +175,27 @@
   };
   watch();
 
+  // The banner video plays silently while on screen; guests can turn the sound on.
+  const reel = $('#reel');
+  if (reel) {
+    const soundButton = $('#reelSound');
+    const label = $('span', soundButton);
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      reel.controls = true;
+    } else {
+      new IntersectionObserver(([entry]) => {
+        if (entry.isIntersecting) reel.play().catch(() => {});
+        else reel.pause();
+      }, { threshold: .35 }).observe(reel);
+    }
+    soundButton.addEventListener('click', () => {
+      reel.muted = !reel.muted;
+      if (!reel.muted) reel.play().catch(() => {});
+      soundButton.setAttribute('aria-pressed', String(!reel.muted));
+      label.textContent = reel.muted ? 'Sound on' : 'Sound off';
+    });
+  }
+
   // The ticket tilts toward the pointer and the foil follows it --------------
   const ticket = $('#ticket');
   if (ticket && matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches) {
