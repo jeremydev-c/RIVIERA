@@ -32,7 +32,7 @@ export const PAGES = [
   {
     path: '/dress-code', view: 'dress-code', label: 'Dress Code',
     title: "Dress Code · The Grand Riviera Prom '26",
-    description: 'Black and metallic gold, cut long. The dress code applies to every guest and is upheld at the door.',
+    description: 'Official or glam, in any colour. Black and gold is the theme of the night. The dress code applies to every guest and is upheld at the door.',
     eyebrow: 'The dress code',
     heading: 'Dress <em>to be remembered</em>',
     blurb: 'Arrive dressed for the room you are walking into.',

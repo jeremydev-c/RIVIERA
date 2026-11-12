@@ -244,7 +244,7 @@ h2 em { font-style: italic; font-weight: 400; color: var(--gold-light); }
 .dress p:not(.eyebrow):not(.dress-word):not(.dress-and) { max-width: 36ch; }
 .dress-black { background: #050403; border-block: 1px solid var(--line); }
 .dress-black .eyebrow { position: absolute; top: clamp(40px, 6vw, 84px); left: var(--gutter); }
-.dress h2, .dress-word { font: 400 clamp(84px, 15.5vw, 240px)/.92 var(--display); letter-spacing: -.02em; margin-bottom: 22px; }
+.dress h2, .dress-word { font: 400 clamp(72px, 11vw, 168px)/.92 var(--display); letter-spacing: -.02em; margin-bottom: 22px; }
 .dress h2 { color: var(--ivory); }
 .dress-gold { background: var(--foil); background-size: 220% 100%; color: #1b130a; animation: sheen 14s ease-in-out infinite alternate; }
 .dress-word { font-style: italic; color: #120c05; }
