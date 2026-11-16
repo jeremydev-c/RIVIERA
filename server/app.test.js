@@ -88,7 +88,7 @@ test('sharing, Instagram and calendar are on the page', async () => {
   const body = await calendar.text();
   assert.match(calendar.headers.get('content-type'), /text\/calendar/);
   assert.match(body, /DTSTART:20261204T150000Z\r\nDTEND:20261204T210000Z/);
-  assert.match(body, /LOCATION:The Event Space\\, Westlands/);
+  assert.match(body, /LOCATION:The Event Space\\, Amee Arcade\\, Westlands/);
 });
 
 test('pages still load when the database is missing', async () => {

@@ -16,10 +16,10 @@ export const PAGES = [
   {
     path: '/tickets', view: 'tickets', label: 'Tickets',
     title: "Tickets · The Grand Riviera Prom '26",
-    description: 'Early bird tickets from KES 2,400. Friday 4 December, 6 PM to midnight at The Event Space, Westlands. Ages 16 and above.',
+    description: 'The SYD Wave is live: 40% off tickets, named after our DJ, Sydney. Friday 4 December, 6 PM to midnight at The Event Space, Westlands. Ages 16 and above.',
     eyebrow: 'Tickets',
-    heading: 'Early bird <em>tickets are out</em>',
-    blurb: 'Limited, and released in waves.',
+    heading: 'The SYD Wave <em>is live</em>',
+    blurb: '40% off tickets, named after our DJ, Sydney.',
   },
   {
     path: '/invite', view: 'invite', label: "I'm Going", script: '/js/invite.js',
@@ -64,7 +64,7 @@ export const PAGES = [
   {
     path: '/questions', view: 'questions', label: 'Questions',
     title: "Questions · The Grand Riviera Prom '26",
-    description: 'Age limit, dress code, tickets, the crowning and how to find The Event Space in Westlands.',
+    description: 'Age limit, dress code, tickets, the crowning and how to find The Event Space at Amee Arcade, Westlands.',
     eyebrow: 'Before you come',
     heading: 'Good <em>questions</em>',
     blurb: 'Everything else you need to know.',
