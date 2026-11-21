@@ -1,11 +1,54 @@
 <section class="invite" aria-label="Make your invite card">
   <div class="invite-grid">
-    <form class="card form" id="inviteForm" novalidate>
+    <form class="card form invite-form" id="inviteForm" novalidate>
       <h2>Make your card</h2>
-      <p class="form-help">Type your name and your card appears straight away. It is made on your own phone, so we never see or save your name.</p>
-      <label class="field"><span>Your name</span><input name="name" maxlength="28" autocomplete="given-name" required></label>
-      <button class="btn btn-foil" type="submit"><span id="inviteAction">Save your card</span></button>
+      <p class="form-help">Pick a look, add your name and post it. Everything is made on your own phone, so we never see your name or your photo.</p>
+
+      <fieldset class="field">
+        <legend>Pick a design</legend>
+        <div class="invite-designs" id="inviteDesigns">
+          <button type="button" data-design="sunset" aria-pressed="true"><canvas width="216" height="384" aria-hidden="true"></canvas><span>Sunset</span></button>
+          <button type="button" data-design="boarding" aria-pressed="false"><canvas width="216" height="384" aria-hidden="true"></canvas><span>Boarding pass</span></button>
+          <button type="button" data-design="marquee" aria-pressed="false"><canvas width="216" height="384" aria-hidden="true"></canvas><span>Marquee</span></button>
+          <button type="button" data-design="spotlight" aria-pressed="false"><canvas width="216" height="384" aria-hidden="true"></canvas><span>Your photo</span></button>
+        </div>
+      </fieldset>
+
+      <label class="field"><span>Your name</span><input name="name" maxlength="30" autocomplete="given-name"></label>
+
+      <div class="invite-photo" id="invitePhotoTools" hidden>
+        <label class="upload">
+          <input type="file" id="invitePhoto" accept="image/*">
+          <span class="upload-text"><b id="invitePhotoLabel">Add your photo</b>It stays on your phone. Drag the card to move it.</span>
+        </label>
+        <label class="field invite-zoom"><span>Zoom</span><input type="range" id="inviteZoom" min="1" max="3" step="0.01" value="1"></label>
+      </div>
+
+      <fieldset class="field">
+        <legend>Your line</legend>
+        <div class="chips invite-vibes">
+          <label><input type="radio" name="vibe" value="0" checked><span>Is going to</span></label>
+          <label><input type="radio" name="vibe" value="1"><span>Pulling up to</span></label>
+          <label><input type="radio" name="vibe" value="2"><span>Will be at</span></label>
+          <label><input type="radio" name="vibe" value="3"><span>Is ready for</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="field">
+        <legend>Size</legend>
+        <div class="chips">
+          <label><input type="radio" name="format" value="story" checked><span>Story &amp; status</span></label>
+          <label><input type="radio" name="format" value="post"><span>Feed post</span></label>
+        </div>
+      </fieldset>
+
+      <div class="invite-actions">
+        <button class="btn btn-foil" type="submit" id="inviteSave"><span>Save your card</span></button>
+        <button class="btn btn-outline" type="button" id="inviteVideo"><span>Save as video</span></button>
+      </div>
+      <button class="link-btn invite-caption" type="button" id="inviteCaption">Copy a caption to post with it</button>
       <p class="form-msg" role="status"></p>
+
       <ol class="invite-steps">
         <li>Save or share your card.</li>
         <li>Post it to your Instagram or WhatsApp status.</li>
@@ -13,7 +56,7 @@
       </ol>
     </form>
     <figure class="invite-preview">
-      <canvas id="inviteCanvas" width="1080" height="1920" role="img" aria-label="Your personal gold invitation to The Grand Riviera"></canvas>
+      <canvas id="inviteCanvas" width="1080" height="1920" role="img" aria-label="Your personal invitation to The Grand Riviera"></canvas>
     </figure>
   </div>
 </section>
