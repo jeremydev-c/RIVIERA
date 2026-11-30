@@ -11,15 +11,15 @@ export const PAGES = [
   {
     path: '/', view: 'home',
     title: "The Grand Riviera Prom '26 · 4 December, Westlands, Nairobi",
-    description: "Friday 4 December, 6 PM to midnight at The Event Space, Westlands, Nairobi. Food, live music, photobooths and the crowning of Prom King and Queen. Ages 16 and above. Early bird tickets from KES 2,400.",
+    description: "Friday 4 December, 6 PM to midnight at The Event Space, Westlands, Nairobi. Food, live music, photobooths and the crowning of Prom King and Queen. Ages 16 and above. Wave 2 tickets from KES 1,800.",
   },
   {
     path: '/tickets', view: 'tickets', label: 'Tickets',
     title: "Tickets · The Grand Riviera Prom '26",
-    description: 'The SYD Wave is live: 40% off tickets, named after our DJ, Sydney. Friday 4 December, 6 PM to midnight at The Event Space, Westlands. Ages 16 and above.',
+    description: 'Wave 2 tickets are live: from KES 1,800, or KES 1,650 each for a group of 4. Friday 4 December, 6 PM to midnight at The Event Space, Westlands. Ages 16 and above.',
     eyebrow: 'Tickets',
-    heading: 'The SYD Wave <em>is live</em>',
-    blurb: '40% off tickets, named after our DJ, Sydney.',
+    heading: 'Wave 2 <em>is live</em>',
+    blurb: 'From KES 1,800. Squads of 4 pay KES 1,650 each.',
   },
   {
     path: '/invite', view: 'invite', label: "I'm Going", script: '/js/invite.js',
@@ -76,7 +76,7 @@ const SHARE_ALT = 'A gold sun setting over a dark sea, above the words The Grand
 const escapeHtml = (text) => String(text).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 
 const whatsappLink = (url) => {
-  const text = `The Grand Riviera Prom '26 is on Friday 4 December at The Event Space, Westlands. Tickets from KES 2,400: ${url}`;
+  const text = `The Grand Riviera Prom '26 is on Friday 4 December at The Event Space, Westlands. Tickets from KES 1,800: ${url}`;
   return `https://wa.me/?text=${encodeURIComponent(text)}`;
 };
 

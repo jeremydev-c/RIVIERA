@@ -59,7 +59,7 @@ test('the page ships its content and share image in the raw HTML', async () => {
   const { status, data } = await send('/');
   assert.equal(status, 200);
   assert.match(data, /og:image/);
-  assert.match(data, /KES 2,400/);
+  assert.match(data, /KES 1,800/);
   assert.match(data, /Westlands/);
   assert.doesNotMatch(data, /%%SITE_URL%%/);
 });

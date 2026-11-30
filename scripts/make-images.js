@@ -37,7 +37,7 @@ const share = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"
   <text x="600" y="150" text-anchor="middle" font-family="${fonts}" font-size="104" letter-spacing="14" fill="#fbeebc">THE GRAND</text>
   <text x="600" y="330" text-anchor="middle" font-family="${fonts}" font-style="italic" font-size="190" fill="#fbeebc">Riviera</text>
   <text clip-path="url(#disc)" x="600" y="330" text-anchor="middle" font-family="${fonts}" font-style="italic" font-size="190" fill="#120c05">Riviera</text>
-  <text x="600" y="606" text-anchor="middle" font-family="Century Gothic, Arial, sans-serif" font-size="27" letter-spacing="5" fill="#fbeebc">FRI 4 DEC · WESTLANDS, NAIROBI · TICKETS FROM KES 2,400</text>
+  <text x="600" y="606" text-anchor="middle" font-family="Century Gothic, Arial, sans-serif" font-size="27" letter-spacing="5" fill="#fbeebc">FRI 4 DEC · WESTLANDS, NAIROBI · TICKETS FROM KES 1,800</text>
 </svg>`;
 
 await sharp(Buffer.from(share)).png({ compressionLevel: 9 }).toFile('public/img/share.png');
